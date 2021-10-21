@@ -10,3 +10,14 @@ Original is
 Change to
 
 `assign featured_media = product.media[3] | default: product.featured_media`
+
+
+-----
+
+`product-images.liquid` update line 50.
+
+Orignall
+
+`class="product__thumbs product__thumbs--{{ thumbnail_position }} product__thumbs-placement--{{ image_position }}{% if product.media.size == 1 %} medium-up--hide{% endif %} small--hide"`
+
+I remove the small--hide class to let it show even when is on mobile.
