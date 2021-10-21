@@ -21,3 +21,9 @@ Orignall
 `class="product__thumbs product__thumbs--{{ thumbnail_position }} product__thumbs-placement--{{ image_position }}{% if product.media.size == 1 %} medium-up--hide{% endif %} small--hide"`
 
 I remove the small--hide class to let it show even when is on mobile.
+
+-----
+
+`theme.css.liquid`
+
+line 9871, `display:block` to `display:none` to hide the ugly dot.
